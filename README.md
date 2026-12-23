@@ -1,6 +1,6 @@
 # Claude Skills for Google Ads
 
-33 free Claude skills for Google Ads. They audit an account, clean up search terms, write RSA ads, pace budgets and write client reports. I built them for my own agency work at [PPC.io](https://ppc.io/claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), and they're open source under Apache-2.0.
+34 free Claude skills for Google Ads. They audit an account, clean up search terms, write RSA ads, pace budgets and write client reports. I built them for my own agency work at [PPC.io](https://ppc.io/claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), and they're open source under Apache-2.0.
 
 [![Watch the Claude skills I use most for Google Ads](https://i.ytimg.com/vi/2bRzxcf9qVY/maxresdefault.jpg)](https://www.youtube.com/watch?v=2bRzxcf9qVY)
 
@@ -27,7 +27,7 @@ To add one skill on its own, copy its folder from `skills/` into `~/.claude/skil
 
 **ChatGPT or Gemini.** The 25 skills without scripts work as plain instructions. Open the skill's `SKILL.md`, copy all of it, and paste it in as your instructions.
 
-## All 33 skills, by job
+## All 34 skills, by job
 
 ### Claude skills for search terms and negative keywords
 
@@ -93,11 +93,12 @@ One builds the page behind your ad. The others check it after the click, and fiv
 
 ### Claude skills for Google Ads Scripts and new clients
 
-For agencies: write Google Ads Scripts, plan a new account week by week, and prepare a pitch from one URL.
+For agencies: write Google Ads Scripts, prepare a pitch from one URL, write the proposal after the call, and plan a new account week by week.
 
 | Skill | What it does |
 |---|---|
 | [Google Ads Script Creator](skills/google-ads-script-creator) | Writes Google Ads Scripts with a settings block, GAQL queries and MCC support that run on the first try. [Example](https://ppc.io/free-tools/google-ads-script-creator?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
+| [Client Proposal](skills/client-proposal) (with script) | Writes a proposal from your sales call, one section for each thing the client asked for, then a script checks every quote, number and term against the call. [Test runs](https://ppc.io/blog/claude-proposal-skill?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
 | [New Client Onboarding](skills/new-client-onboarding) | Works out which of 4 phases a new account is in and gives you 3 to 5 actions for this week. [Example](https://ppc.io/free-tools/new-client-onboarding?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
 | [PPC Business Profiler](skills/ppc-business-profiler) | Builds a business profile from a website: what it sells, who it sells to and how it's positioned. [Example](https://ppc.io/free-tools/ppc-business-profiler?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
 | [Sales Intelligence](skills/sales-intelligence) | Takes one prospect URL, finds 3 competitors, compares their landing pages and gives you 3 ways to open the call. [Example](https://ppc.io/free-tools/sales-intelligence?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
