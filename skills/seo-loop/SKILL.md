@@ -59,9 +59,10 @@ For each row past its check date:
 ## Job 5: why did traffic drop
 
 1. Compare the page with its section in the same 2 windows. A drop across the whole section is not a page fault.
-2. Check Google's status page for a core update in those dates: https://status.search.google.com/summary
-3. Read the live page and the query rows before you blame a change. The cause is often not in the code.
-4. Wait 7 days of data before you revert anything.
+2. If one page went to about 0 impressions and the rest held, look the page up in URL Inspection in Search Console. Write down if it is indexed and the last crawl date. If it is indexed with an old crawl date, don't change the title. Make a real improvement to the page, update its date, link to it from related pages, and check again after the next crawl.
+3. Check Google's status page for a core update in those dates: https://status.search.google.com/summary
+4. Read the live page and the query rows before you blame a change. The cause is often not in the code.
+5. Wait 7 days of data before you revert anything.
 
 ## Rules
 
