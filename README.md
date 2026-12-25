@@ -1,6 +1,6 @@
 # Claude Skills for Google Ads
 
-34 free Claude skills for Google Ads. They audit an account, clean up search terms, write RSA ads, pace budgets and write client reports. I built them for my own agency work at [PPC.io](https://ppc.io/claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), and they're open source under Apache-2.0.
+36 free Claude skills for Google Ads. They audit an account, clean up search terms, write RSA ads, pace budgets and write client reports. I built them for my own agency work at [PPC.io](https://ppc.io/google-ads-claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), and they're open source under Apache-2.0.
 
 [![Watch the Claude skills I use most for Google Ads](https://i.ytimg.com/vi/2bRzxcf9qVY/maxresdefault.jpg)](https://www.youtube.com/watch?v=2bRzxcf9qVY)
 
@@ -27,7 +27,7 @@ To add one skill on its own, copy its folder from `skills/` into `~/.claude/skil
 
 **ChatGPT or Gemini.** The 25 skills without scripts work as plain instructions. Open the skill's `SKILL.md`, copy all of it, and paste it in as your instructions.
 
-## All 34 skills, by job
+## All 36 skills, by job
 
 ### Claude skills for search terms and negative keywords
 
@@ -91,6 +91,15 @@ One builds the page behind your ad. The others check it after the click, and fiv
 | [Win more buyers](skills/postclick-buyer-objections) | Finds what makes a good-fit visitor hesitate on your page, and the words that answer it. [Example](https://ppc.io/free-tools/postclick-buyer-objections?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
 | [Brief my designer](skills/postclick-experiment-brief) | Writes a one-page brief for your designer: the change to make and how to check it worked. [Example](https://ppc.io/free-tools/postclick-experiment-brief?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
 
+### Claude skills for keyword research and SEO
+
+Both use Google and YouTube autocomplete, so you don't need a Semrush or Ahrefs key.
+
+| Skill | What it does |
+|---|---|
+| [Keyword Research](skills/keyword-research) (with script) | Finds what people type for a seed and gives you a Google Ads ad group with negatives, or a page plan. [Test runs](https://ppc.io/blog/claude-keyword-research-skill?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
+| [SEO Loop](skills/seo-loop) (with script) | Picks the next page to write, logs every SEO change with a prediction, and grades it 4 weeks later from your Search Console exports. [Test runs](https://ppc.io/blog/claude-seo-skill?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) |
+
 ### Claude skills for Google Ads Scripts and new clients
 
 For agencies: write Google Ads Scripts, prepare a pitch from one URL, write the proposal after the call, and plan a new account week by week.
@@ -122,8 +131,8 @@ claude plugin eval . --scaffold --allow-tools Bash Write --runs 1
 
 ## Who made these
 
-I'm Stewart Dunlop. I run [PPC.io](https://ppc.io/?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), a Google Ads agency, and I use these skills on client accounts every week. Every skill has a page on [ppc.io/claude-skills](https://ppc.io/claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) with a worked example.
+I'm Stewart Dunlop. I run [PPC.io](https://ppc.io/?utm_source=github&utm_medium=readme&utm_campaign=claude-skills), a Google Ads agency, and I use these skills on client accounts every week. Every skill has a page on [ppc.io/claude-skills](https://ppc.io/google-ads-claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills) with a worked example.
 
-If you'd rather I ran them on your account, I'll record a free teardown. The form is at the bottom of [the skills page](https://ppc.io/claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills).
+If you'd rather I ran them on your account, I'll record a free teardown. The form is at the bottom of [the skills page](https://ppc.io/google-ads-claude-skills?utm_source=github&utm_medium=readme&utm_campaign=claude-skills).
 
 Found a bug, or want a skill for something else? Open an issue.
